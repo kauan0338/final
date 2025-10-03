@@ -31,6 +31,7 @@ flex-direction: column;
   display: flex;
   justify-content: center;
   align-items: center;
+  color: white;
 }
 
 .foto1{
@@ -94,7 +95,9 @@ h1{
   }
 
   .botao{
-      padding: 20px 60px;
+      padding: 20px 0px;
+      width:100%;
+    
   }
 }
 /* FIM BANNER */
@@ -117,7 +120,8 @@ h1{
 li{ list-style: none;}
 
 .a1{
-    color: #0699a6;
+  color: black;
+  text-decoration: none;
 }
 
 @media screen and (max-width: 1440px) {
@@ -167,7 +171,7 @@ margin-top: 10px;
 .fest{  
     color: rgba(6, 153, 166, 1);
 }
-.social{color: rgba(6, 153, 166, 1);
+.social{color:black;
     text-decoration: none;
     font-family: "fontex";
     display: flex;
